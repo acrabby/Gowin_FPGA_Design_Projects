@@ -14,7 +14,7 @@ Control external DDR3 from a serial terminal. Single-word access, block verify, 
 ![DDR3](https://img.shields.io/badge/DDR3-128%20MB%20tested-red?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Working%20on%20HW-brightgreen?style=flat-square)
 
-**Designer:** Acrabby &nbsp;·&nbsp; **Language:** SystemVerilog 2017 &nbsp;·&nbsp; **Tool:** Gowin EDA
+**Designer:** acrabby &nbsp;·&nbsp; **Language:** SystemVerilog 2017 &nbsp;·&nbsp; **Tool:** Gowin EDA
 
 </div>
 
