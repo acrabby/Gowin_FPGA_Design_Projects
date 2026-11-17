@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K DDR3 UART Tester (Real DDR3)
  * File      : uart_tx.sv
  * Summary   : UART transmitter (8N1), one byte per start pulse.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  *
