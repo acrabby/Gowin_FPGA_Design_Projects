@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K DDR3 UART Tester (Real DDR3)
  * File      : ddr_backend_gowin.sv
  * Summary   : Real DDR3 backend using Gowin DDR3 IP with safe clock crossing.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  *

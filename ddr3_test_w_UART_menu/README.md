@@ -127,7 +127,7 @@ On the first miscompare, the engine latches the **word address, expected pattern
 
 On power-up / reset:
 ```
-*** ACRABBY DDR3 GW2A TEST PROJECT ***
+*** acrabby DDR3 GW2A TEST PROJECT ***
 Type HELP for menu
 >
 ```

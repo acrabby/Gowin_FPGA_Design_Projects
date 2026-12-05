@@ -2,7 +2,7 @@
  * Project   : macos_i2c_rtc_uart
  * File      : uart_tx.sv
  * Summary   : UART transmitter (8N1), one byte per start pulse.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-26
  */

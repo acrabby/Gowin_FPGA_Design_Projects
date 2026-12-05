@@ -24,7 +24,7 @@ What it shows:
 ## What This Project Does
 - Initializes an ST77xx-family TFT panel over SPI.
 - Continuously refreshes the full 128x160 frame.
-- Shows 7 pages, including an `ACRABBY` page and a DHT22 monitor page.
+- Shows 7 pages, including an `acrabby` page and a DHT22 monitor page.
 - Reads DHT22 periodically while the DHT page is active.
 - Keeps RTL modular (`ui_page_control`, `dht_display_formatter`, `tft_page_renderer`).
 
@@ -54,7 +54,7 @@ macos_tft18_spi_dht22/
 
 ## Code Architecture (Module Responsibilities)
 - `rtl/top_tft18_spi.sv`: Top-level integration; ST77xx init/frame transfer FSM; connects all submodules.
-- `rtl/tft_page_renderer.sv`: Pixel generator for all pages/patterns (color bars, gradient, ACRABBY, DHT page UI).
+- `rtl/tft_page_renderer.sv`: Pixel generator for all pages/patterns (color bars, gradient, acrabby, DHT page UI).
 - `rtl/ui_page_control.sv`: Button event handling (`next/prev`), frame-boundary-safe page switch, DHT-page timer, periodic DHT start pulse.
 - `rtl/dht_display_formatter.sv`: Converts DHT raw values to display digits (`xx.x`) and holds last valid/error status.
 - `rtl/dht22_ctrl.sv`: DHT22 low-level timing controller (single-wire start/response/bit capture + checksum validity).
@@ -91,7 +91,7 @@ Notes:
 - Pattern 2: solid blue
 - Pattern 3: vertical color bars
 - Pattern 4: gradient
-- Pattern 5: `ACRABBY` text on dark background
+- Pattern 5: `acrabby` text on dark background
 - Pattern 6: DHT22 monitor (`temp xx.x`, `humid xx.x`)
 
 DHT22 status stripe on top of pattern 6:
@@ -103,7 +103,7 @@ DHT22 status stripe on top of pattern 6:
 DHT22 behavior in pattern 6:
 - Measurement starts automatically when you enter pattern 6.
 - Then it continues periodically (every ~2 seconds, limited by sensor timing).
-- A small `ACRABBY` label is shown at top-left.
+- A small `acrabby` label is shown at top-left.
 - A 1-Hz corner timer (`00..99`) is shown at top-right.
 
 Why not 1-second DHT reads?

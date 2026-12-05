@@ -1,7 +1,7 @@
 // Project   : macos_tft18_spi_dht22
 // File      : macos_tft18_spi_dht22.cst
 // Summary   : Tang Primer 20K pin constraints for 1.8" SPI TFT + buttons + DHT22.
-// Designer  : Acrabby
+// Designer  : acrabby
 // Updated   : 2026-04-25
 
 // -----------------------------------------------------------------------------

@@ -2,7 +2,7 @@
  * Project   : macos_i2c_rtc_uart
  * File      : uart_rx.sv
  * Summary   : UART receiver (8N1), emits one-cycle valid pulse per byte.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-26
  */

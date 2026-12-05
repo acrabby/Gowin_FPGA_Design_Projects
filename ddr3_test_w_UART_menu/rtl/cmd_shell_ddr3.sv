@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K DDR3 UART Tester (Real DDR3)
  * File      : cmd_shell_ddr3.sv
  * Summary   : UART command shell that parses user commands and prints reports.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  *

@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K LED Chaser Smoke Test
  * File      : top_led_chaser.sv
  * Summary   : Knight-rider LEDs + UART heartbeat sentence with seconds counter.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  *

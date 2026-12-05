@@ -1,8 +1,8 @@
 /*
  * Project   : Tang Primer 20K HDMI Pattern Demo
  * File      : pattern_canvas.sv
- * Summary   : Animated background + moving ACRABBY logo
- * Designer  : Acrabby / ChatGPT
+ * Summary   : Animated background + moving acrabby logo
+ * Designer  : acrabby / ChatGPT
  * Language  : SystemVerilog
  */
 

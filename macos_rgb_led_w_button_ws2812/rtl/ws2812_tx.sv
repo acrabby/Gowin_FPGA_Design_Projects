@@ -2,7 +2,7 @@
  * Project   : macOS RGB LED With Button WS2812
  * File      : ws2812_tx.sv
  * Summary   : Single-pixel WS2812 transmitter (GRB, MSB-first, one-wire timing).
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-24
  *

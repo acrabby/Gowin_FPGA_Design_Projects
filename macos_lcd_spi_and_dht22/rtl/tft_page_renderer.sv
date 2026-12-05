@@ -2,7 +2,7 @@
  * Project   : macos_tft18_spi_dht22
  * File      : tft_page_renderer.sv
  * Summary   : Pixel renderer for color patterns and DHT monitor page.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  *
@@ -37,7 +37,7 @@ module tft_page_renderer (
         begin
             row_bits = 5'b00000;
 
-            // Glyph set used by "ACRABBY" banner and corner label.
+            // Glyph set used by "acrabby" banner and corner label.
             case (glyph_id)
                 3'd0: begin // A
                     case (row)
@@ -233,7 +233,7 @@ module tft_page_renderer (
                     pattern_color565 = {r, g, b};
                 end
                 3'd5: begin
-                    // "ACRABBY" text mode.
+                    // "acrabby" text mode.
                     text_px = 1'b0;
                     local_x = '0;
                     local_y = '0;
@@ -343,7 +343,7 @@ module tft_page_renderer (
                         if (pixel_on)
                             pattern_color565 = 16'h07FF;
 
-                        // Small corner label: ACRABBY (x1 font, green)
+                        // Small corner label: acrabby (x1 font, green)
                         text_px = 1'b0;
                         if (y_i >= 8'd12 && y_i < 8'd19) begin
                             local_y = y_i - 8'd12;

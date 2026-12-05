@@ -1,11 +1,11 @@
 # Gowin FPGA Design Projects
-Designed and developed by Acrabby
+Designed and developed by acrabby
 
 This repository contains FPGA design work for the Gowin G2WA model on the Sipeed Tang Primer development board.
 
 ![Gowin board photo](hdmi_acrabby_demo/media/photo_of_gowin_board.PNG)
 
-Designed and developed by Acrabby, this collection focuses on practical FPGA experiments and demos built with macOS-friendly workflows while also supporting Windows and Linux toolchains.
+Designed and developed by acrabby, this collection focuses on practical FPGA experiments and demos built with macOS-friendly workflows while also supporting Windows and Linux toolchains.
 
 Many of the project READMEs also include YouTube video links for the demos and build examples.
 

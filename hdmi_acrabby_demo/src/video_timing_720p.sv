@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K HDMI Pattern Demo (Phase-1)
  * File      : video_timing_720p.sv
  * Summary   : 1280x720 timing generator with HS/VS/DE and pixel coordinates.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  */
 

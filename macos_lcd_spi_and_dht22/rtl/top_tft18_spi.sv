@@ -3,7 +3,7 @@
  * File      : top_tft18_spi.sv
  * Summary   : Tang Primer 20K top module that initializes a 128x160 ST77xx TFT
  *             and continuously draws simple color/pattern frames.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  *
@@ -12,7 +12,7 @@
  * - Module pin names follow the common TFT silk labels:
  *     LED, SCK, SDA(MOSI), A0(DC), RESET, CS, GND, VCC
  * - Adds DHT22 single-wire sensor support with periodic sampling in DHT page.
- * - DHT page includes a small "ACRABBY" label and a 1-Hz corner timer.
+ * - DHT page includes a small "acrabby" label and a 1-Hz corner timer.
  * - No UART is used. Control is with board buttons.
  */
 module top_tft18_spi #(

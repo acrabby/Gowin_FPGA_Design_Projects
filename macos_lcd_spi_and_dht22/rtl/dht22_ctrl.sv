@@ -2,7 +2,7 @@
  * Project   : macos_tft18_spi_dht22
  * File      : dht22_ctrl.sv
  * Summary   : Single-wire DHT22 reader with manual start pulse interface.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  *

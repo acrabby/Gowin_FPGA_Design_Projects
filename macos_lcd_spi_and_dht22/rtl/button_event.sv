@@ -2,7 +2,7 @@
  * Project   : macos_tft18_spi_dht22
  * File      : button_event.sv
  * Summary   : Button synchronizer + debounce + one-clock press pulse generator.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  */

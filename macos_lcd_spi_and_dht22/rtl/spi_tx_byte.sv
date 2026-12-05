@@ -2,7 +2,7 @@
  * Project   : macos_tft18_spi_dht22
  * File      : spi_tx_byte.sv
  * Summary   : Small SPI mode-0 byte transmitter (MSB-first).
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  *

@@ -1,7 +1,7 @@
 // Project   : macos_i2c_rtc_uart
 // File      : macos_i2c_rtc_uart.cst
 // Summary   : Tang Primer 20K pin constraints for DS3231 I2C + UART terminal.
-// Designer  : Acrabby
+// Designer  : acrabby
 // Updated   : 2026-04-26
 
 // -----------------------------------------------------------------------------

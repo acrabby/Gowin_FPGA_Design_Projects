@@ -1,6 +1,6 @@
 # macos_i2c_rtc_uart
 
-Designer: **Acrabby**
+Designer: **acrabby**
 
  **Tang Primer 20K Board - Gowin GW2A-18C FPGA I2C RTC and UART Project**:
 - DS3231 on **I2C**
@@ -332,7 +332,7 @@ Prints whether stream mode is ON/OFF and whether RTC communication is OK/ERR.
 ## CoolTerm Log
 
 ```text
-AACRABBY RTC+UART READY
+Aacrabby RTC+UART READY
 Type MENU + Enter
 MENU/M   : show menu
 READ/R   : read time once
@@ -392,7 +392,7 @@ STATUS stream=OFF rtc=OK
 The following log was captured after powering the FPGA system off for a while and powering it back on. The DS3231 kept time from its backup battery, and the FPGA read the continued time after reboot.
 
 ```text
-AACRABBY RTC+UART READY
+Aacrabby RTC+UART READY
 Type MENU + Enter
 MENU/M   : show menu
 READ/R   : read time once

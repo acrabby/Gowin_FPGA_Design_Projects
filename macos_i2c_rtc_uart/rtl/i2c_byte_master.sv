@@ -2,7 +2,7 @@
  * Project   : macos_i2c_rtc_uart
  * File      : i2c_byte_master.sv
  * Summary   : Open-drain I2C byte engine (start/stop/read/write, ACK check).
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-26
  */

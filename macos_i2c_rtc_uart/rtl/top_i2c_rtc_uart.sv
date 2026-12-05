@@ -2,7 +2,7 @@
  * Project   : macos_i2c_rtc_uart
  * File      : top_i2c_rtc_uart.sv
  * Summary   : DS3231 RTC over I2C with interactive UART menu on Tang Primer 20K.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-26
  *
@@ -283,7 +283,7 @@ module top_i2c_rtc_uart #(
 
         unique case (pr_state)
             PR_BANNER1: begin
-                // "ACRABBY RTC+UART READY\r\n"
+                // "acrabby RTC+UART READY\r\n"
                 msg_len = 8'd24;
                 case (pr_idx)
                     8'd0:  msg_char = "A";

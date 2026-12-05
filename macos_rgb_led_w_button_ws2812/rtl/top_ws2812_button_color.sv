@@ -2,7 +2,7 @@
  * Project   : macOS RGB LED With Button WS2812
  * File      : top_ws2812_button_color.sv
  * Summary   : 4-button control of onboard WS2812 RGB LED (color + brightness + auto mode).
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-24
  *

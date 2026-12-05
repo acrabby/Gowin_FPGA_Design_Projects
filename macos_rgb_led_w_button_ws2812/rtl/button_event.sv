@@ -2,7 +2,7 @@
  * Project   : macOS RGB LED With Button WS2812
  * File      : button_event.sv
  * Summary   : Debounce + one-shot event generator for active-low push buttons.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-24
  */

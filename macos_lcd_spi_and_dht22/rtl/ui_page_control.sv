@@ -2,7 +2,7 @@
  * Project   : macos_tft18_spi_dht22
  * File      : ui_page_control.sv
  * Summary   : Handles button-based page navigation, DHT start pulses, and UI timer.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  *

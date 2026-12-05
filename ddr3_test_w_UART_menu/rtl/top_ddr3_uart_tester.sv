@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K DDR3 UART Tester (Real DDR3)
  * File      : top_ddr3_uart_tester.sv
  * Summary   : Top-level integration for UART shell + real DDR3 test backend.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  *

@@ -1,7 +1,7 @@
 // Project   : Tang Primer 20K LED Chaser Smoke Test
 // File      : led_chaser_smoke_test.cst
 // Summary   : Minimum pin constraints for build/program smoke test.
-// Designer  : Acrabby
+// Designer  : acrabby
 // Updated   : 2026-04-24
 
 // 27 MHz board oscillator

@@ -1,6 +1,6 @@
 # Tang Primer 20K HDMI Pattern Demo
 
-- Designer: Acrabby
+- Designer: acrabby
 - Summary: Custom HDMI bring-up demo written in SystemVerilog (for user logic), with clear and editable structure.
 
 ## What This Project Is

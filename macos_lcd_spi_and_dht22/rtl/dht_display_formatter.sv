@@ -2,7 +2,7 @@
  * Project   : macos_tft18_spi_dht22
  * File      : dht_display_formatter.sv
  * Summary   : Latches DHT22 results and formats them into display digits.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-25
  *

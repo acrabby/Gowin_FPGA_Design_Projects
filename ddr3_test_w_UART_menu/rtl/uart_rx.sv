@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K DDR3 UART Tester (Real DDR3)
  * File      : uart_rx.sv
  * Summary   : UART receiver (8N1), emits one-cycle valid pulse per byte.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  *

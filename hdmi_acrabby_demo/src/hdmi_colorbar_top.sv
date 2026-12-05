@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K HDMI Pattern Demo (Phase-1)
  * File      : hdmi_colorbar_top.sv
  * Summary   : Custom HDMI test scene generator (not stock colorbar).
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Notes     : Keeps Gowin TMDS TX + PLL IP, but video logic is custom.
  */

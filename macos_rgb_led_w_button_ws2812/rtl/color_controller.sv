@@ -2,7 +2,7 @@
  * Project   : macOS RGB LED With Button WS2812
  * File      : color_controller.sv
  * Summary   : Button-driven color/brightness controller for one WS2812 LED.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated   : 2026-04-24
  */

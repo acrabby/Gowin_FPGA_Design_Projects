@@ -2,7 +2,7 @@
  * Project   : Tang Primer 20K LED Chaser Smoke Test
  * File      : uart_tx.sv
  * Summary   : Compact UART transmitter (8N1) with start-strobe interface.
- * Designer  : Acrabby
+ * Designer  : acrabby
  * Language  : SystemVerilog
  * Updated
  */
